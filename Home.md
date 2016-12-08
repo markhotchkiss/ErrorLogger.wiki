@@ -12,7 +12,7 @@ PM> Install-Package MJH.ErrorLogger
 
 ##Usage
 
-1. Create a new Class to instantiate the logger.
+Create a new Class to instantiate the logger.
 
 ```javascript
     public static class InternalLogger
@@ -29,8 +29,7 @@ PM> Install-Package MJH.ErrorLogger
     }
 ```
 
-2. Call the Static Class where required and pass the arguments.
-
+Call the Static Class where required and pass the arguments.
 ```javascript  
    try
    {
