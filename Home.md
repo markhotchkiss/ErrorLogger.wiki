@@ -30,6 +30,7 @@ PM> Install-Package MJH.ErrorLogger
 ```
 
 2. Call the Static Class where required and pass the arguments.
+
 ```javascript  
    try
    {
