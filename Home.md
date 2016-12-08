@@ -6,14 +6,14 @@ Check the [Usage](https://github.com/markhotchkiss/ErrorLogger/wiki#usage) secti
 ##Setup
 
 1. Either clone this repository using your local tools, or download from NuGet.
-    <try
+    `try
     {
      Process();
     }
     catch (Exception exception)
     {
     InternalLogger.Create().LogError(LogCategory.File, exception);
-    }>
+    }`
 
 
 ##Usage
