@@ -7,14 +7,14 @@ Check the [Usage](https://github.com/markhotchkiss/ErrorLogger/wiki#usage) secti
 
 1. Either clone this repository using your local tools, or download from NuGet.
 ```javascript    
-try
-    {
-     Process();
-    }
-    catch (Exception exception)
-    {
-    InternalLogger.Create().LogError(LogCategory.File, exception);
-    }
+                    try
+                    {
+                        Process();
+                    }
+                    catch (Exception exception)
+                    {
+                        InternalLogger.Create().LogError(LogCategory.File, exception);
+                    }
 ```
 
 
